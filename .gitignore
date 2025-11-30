@@ -1,0 +1,11 @@
+### Deno ###
+/.zed/
+
+/input
+/node_modules
+
+.env
+*.orig
+*.pyc
+*.swp
+
